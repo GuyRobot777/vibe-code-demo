@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Acme Cloud",
+    "platform": "hackerone",
+    "url": "https://hackerone.com/acme-cloud",
+    "offers_bounties": true,
+    "min_bounty": 250,
+    "max_bounty": 25000,
+    "avg_response_hours": 12,
+    "scope": ["web", "api", "cloud"],
+    "assets": ["*.acme.io", "api.acme.io"],
+    "updated": "2026-06-01"
+  },
+  {
+    "name": "Globex Pay",
+    "platform": "bugcrowd",
+    "url": "https://bugcrowd.com/globex-pay",
+    "offers_bounties": true,
+    "min_bounty": 500,
+    "max_bounty": 40000,
+    "avg_response_hours": 36,
+    "scope": ["web", "api", "mobile", "payments"],
+    "assets": ["pay.globex.com", "*.globex.com"],
+    "updated": "2026-05-20"
+  },
+  {
+    "name": "Initech Mail",
+    "platform": "hackerone",
+    "url": "https://hackerone.com/initech-mail",
+    "offers_bounties": false,
+    "min_bounty": 0,
+    "max_bounty": 0,
+    "avg_response_hours": 72,
+    "scope": ["web"],
+    "assets": ["mail.initech.com"],
+    "updated": "2026-03-10"
+  },
+  {
+    "name": "Hooli Search",
+    "platform": "hackerone",
+    "url": "https://hackerone.com/hooli-search",
+    "offers_bounties": true,
+    "min_bounty": 100,
+    "max_bounty": 15000,
+    "avg_response_hours": 24,
+    "scope": ["web", "api"],
+    "assets": ["search.hooli.com", "*.hooli.com"],
+    "updated": "2026-06-05"
+  },
+  {
+    "name": "Umbrella IoT",
+    "platform": "bugcrowd",
+    "url": "https://bugcrowd.com/umbrella-iot",
+    "offers_bounties": true,
+    "min_bounty": 150,
+    "max_bounty": 8000,
+    "avg_response_hours": 96,
+    "scope": ["iot", "hardware", "mobile"],
+    "assets": ["*.umbrella-iot.net"],
+    "updated": "2026-04-28"
+  },
+  {
+    "name": "Stark Grid",
+    "platform": "intigriti",
+    "url": "https://app.intigriti.com/programs/stark-grid",
+    "offers_bounties": true,
+    "min_bounty": 750,
+    "max_bounty": 60000,
+    "avg_response_hours": 18,
+    "scope": ["web", "api", "cloud", "payments"],
+    "assets": ["grid.stark.com", "*.stark.com"],
+    "updated": "2026-06-07"
+  }
+]
